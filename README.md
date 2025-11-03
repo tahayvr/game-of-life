@@ -21,23 +21,6 @@ Conway's Game of Life is a cellular automaton devised by mathematician John Conw
 
 These simple rules create complex emergent patterns and behaviors.
 
-## Development
-
-Once you've cloned the project and installed dependencies with `npm install`, start a development server:
-
-```bash
-npm run dev
-
-## Building
-
-To create a production version of your app:
-
-```bash
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
 ## License
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)

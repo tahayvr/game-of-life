@@ -44,7 +44,7 @@
 				</p>
 				<Separator class="my-4" />
 				<div class="flex justify-between">
-					<Button variant="outline" href="https://blog.taha.gg/essays/digital-cells-digital-hell">
+					<Button variant="outline" href="https://taha.gg/essays/digital-cells-digital-hell">
 						Theory
 					</Button>
 					<Button
